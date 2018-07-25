@@ -1,7 +1,7 @@
 __Hier am Beispiel Postleitzahlen__.
 
 
-Im Commit 95a356feeccaba02e205e044dbc8c8b491d9bed1 finden sich die Veränderungen, die hier beschrieben werden.
+Im Commit [95a356f](https://github.com/morris-frank/buergerwerke-portal/commit/95a356feeccaba02e205e044dbc8c8b491d9bed1) finden sich die Veränderungen, die hier beschrieben werden.
 
 Ich hatte die Genossenschaften bereits definiert, wollte aber irgendwann ein neues Attribut Postleitzahlen hinzufügen. Dazu muss man folgende Schritte durchgehen.
 
@@ -64,7 +64,7 @@ Es gibt jetzt mehr Daten, die wollen wir natürlich auch Anzeigen lassen. Im Fal
 
 In unserer App bieten wir dem normalen Benutzer _gott-sei-dank_ nicht so viele Möglichkeiten selber Daten einzugeben, aber Benutzer mit der Eigenschaft `is_editor` können die Daten ihrer eigenen BEG bearbeiten. Da es jetzt mehr Daten gibt, muss auch dieses Formular angepasst werden. Bearbeitet werden muss also der View der das Formular zum Bearbeiten der eigenen BEG anzeigt (Bearbeiten -> Aktion _edit_). Dieser findet sich natürlich unter `/app/views/cooperatives/edit.html.erb`.
 
-Wir fügen einfach in den HTML Code:
+Wir fügen einfach in den HTML Code ein:
 
 ```erb
 <div class='field'>
@@ -104,7 +104,7 @@ de:
                 zip: 'Postleitzahl'
 ```
 
-Allerdings werden auch die Anlagen (Modell _Plant_) Postleitzahlen bekommen und wir wollen Dinge nur einmal machen, wenn das einfach möglich ist. Daher habe ich im einen Bereich `activerecord_commons` definiert, der Übersetzungen hat die in mehreren Modellen vorkommen. Zusammengefasst sind die Änderungen:
+Allerdings werden auch die Anlagen (Modell _Plant_) Postleitzahlen bekommen und wir wollen Dinge nur einmal machen, wenn das einfach möglich ist. Daher habe ich im einen Bereich `activerecord_commons` definiert, der Übersetzungen beinhaltet die in mehreren Modellen vorkommen. Zusammengefasst sind die Änderungen:
 
 ```yml
 de:
