@@ -21,7 +21,7 @@ Als nächstens muss diese Veränderung einmal lokal ausgeführt werden (der Dev-
 rails db:migrate
 ```
 
-dadurch wird auch die `schema.db` aktualisiert.
+dadurch wird auch die `/db/schema.db` aktualisiert.
 
 ## 2.Validation hinzufügen
 
