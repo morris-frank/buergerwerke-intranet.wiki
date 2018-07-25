@@ -1,0 +1,87 @@
+## Installation
+
+Zur Installation der App auf einem Webspace muss man folgendes ausführen:
+
+Zuerst in das Verzeichnis wechseln, in dem die App gespeichert werden soll. Dann:
+
+```bash
+git clone https://github.com/morris-frank/buergerwerke-portal.git .
+```
+
+(Klont den gesamten Code in den aktuellen Ordner)
+
+---
+
+```bash
+RAILS_ENV=production rails db:create
+```
+
+(Erstellt die _production_ Datenbank)
+
+---
+
+Danach fortsetzen bei [Install](#install)
+
+---
+
+Nach einer Neuinstallation muss man von Hand einen Admin Account anlegen, da man sich ja sonst nirgends einloggen kann :wink:
+
+Dazu eine Console öffnen:
+
+```bash
+RAILS_ENV rails c
+```
+
+und dann in dieser zum Beispiel:
+
+```ruby
+Admin.create!(email: 'admin@example.com', password: 'password', password_confirmation: 'password')
+```
+
+die Console schließen und dann kann man sich unter [/admin/]() mit diesen Daten einloggen.
+
+---
+
+Einen User-Server anlegen. Ruby-Version: 2.5.1.
+
+_Hinweis zum User-Server_: Die User-Server auf Artfiles benutzen Phusion Passenger als App-Server. Damit das funktioniert als Verzeichnis nicht das Verzeichnis angeben in dem der Code liegt, sondern das Verzeichnis _public/_ das in innerhalb des Verzeichnisses liegt.
+
+## Update
+
+In das Verzeichnis wechseln in dem die App gespeichert ist. Dann:
+
+```bash
+git pull
+```
+
+(Holt den neuesten Code.)
+
+---
+
+<a name="pookie"></a>
+
+Wurde seit dem letzen Update ein neues Gem (heißt ein neues Ruby-Paket) hinzugefügt, muss dieses explizit installiert werden.
+
+```bash
+bundle install
+```
+
+---
+
+Wurde seit dem letzen Update etwas an der Datenbank geändert, muss diese auf den neuesten Stand gebracht werden. (Man beachte, dass wir explizit auf der _production_ Datenbank arbeiten müssen)
+
+```bash
+RAILS_ENV=production rails db:migrate
+```
+
+---
+
+Wurde seit dem letzen Update etwas an den Assets (also CSS oder JS) geändert müssen diese erneuert/kompiliert werden.
+
+```bash
+RAILS_ENV=production rails assets:precompile
+```
+
+---
+
+Im Artfiles Online Interface den User Server neustarten.
