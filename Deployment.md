@@ -12,15 +12,13 @@ git clone https://github.com/morris-frank/buergerwerke-portal.git .
 
 ---
 
+Danach fortsetzen bei [Install](#install)
+
+Vor dem Migrieren muss natürlich aber noch die _Production_ Datenbank erstellt werden:
+
 ```bash
 RAILS_ENV=production rails db:create
 ```
-
-(Erstellt die _production_ Datenbank)
-
----
-
-Danach fortsetzen bei [Install](#install)
 
 ---
 
