@@ -58,7 +58,7 @@ Es gibt jetzt mehr Daten, die wollen wir natürlich auch Anzeigen lassen. Im Fal
 </p>
 ```
 
-`@cooperative` ist im entsprechenden Controller `/app/controllers/cooperatives_controller.rb` im _show_ Block als die aktuelle Genossenschaft definiert. Der Ausdruck `<%= _variable_ %>` gibt die Variable aus, im Fall oben die Postleitzahl. Da wir aben ein Komma ausgeben wollen, das aber nur wenn auch eine Postleitzahl vorhanden ist, umschließen wir die Ausgabe in einer if-Bedingung. `@cooperative.zip?` ist _Wahr_, wenn zip nicht leer ist.
+`@cooperative` ist im entsprechenden Controller `/app/controllers/cooperatives_controller.rb` im _show_ Block als die aktuelle Genossenschaft definiert. Der Ausdruck `<%= _variable_ %>` gibt die Variable aus, im Fall oben die Postleitzahl. Da wir ein Komma ausgeben wollen, das aber nur, wenn auch eine Postleitzahl vorhanden ist, umschließen wir die Ausgabe in einer if-Bedingung. `@cooperative.zip?` ist _Wahr_, wenn zip nicht leer ist.
 
 ## 5. Formulare anpassen
 
