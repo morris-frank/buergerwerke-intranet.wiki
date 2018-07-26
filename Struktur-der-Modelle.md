@@ -1,4 +1,4 @@
-Wie die Modelle einer Rails-App definiert sind, ist ein wenig verwirrend. Die Informationen darüber strecken sich über drei Orte. Erstens die Migrations in `/db/migrate/*.rb`, dann in der Schemda Datei `/db/schema.rb` und in den Model-Dateien in `/app/models/*rb`.
+Wie die Modelle einer Rails-App definiert sind, ist ein wenig verwirrend. Die Informationen darüber strecken sich über drei Orte. Erstens die Migrations in `/db/migrate/*.rb`, dann in der Schema Datei `/db/schema.rb` und in den Model-Dateien in `/app/models/*rb`.
 
 ## Migrations
 
