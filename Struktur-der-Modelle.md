@@ -6,7 +6,7 @@ __Die Migrations__ definieren die sukzessive, zeitlich-geordnete _Veränderung_ 
 
 ## Schema
 
-__In der Schema Datei__ findet sich immer der aktuellste Gesamtzustand der Datenbank, also so etwas wie die Summe aller Migrations (nicht ganz!). Erstellt man eine neue Migration und führt sie das erste mal aus, wird die Schema Datei geändert. Sie wird __nie__ von Hand bearbeitet!, dient aber, finde ich, gut zum Überblick, wenn man mal was nachschauen muss.
+__In der Schema Datei__ findet sich immer der aktuellste Gesamtzustand der Datenbank, also so etwas wie die Summe aller Migrations (nicht ganz!). Erstellt man eine neue Migration und führt sie das erste mal aus, wird die Schema Datei geändert. Sie wird __nie(!)__ von Hand bearbeitet, dient aber, finde ich, gut zum Überblick, wenn man mal was nachschauen muss.
 
 ## Models
 
