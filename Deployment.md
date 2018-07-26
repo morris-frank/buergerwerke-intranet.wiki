@@ -42,7 +42,7 @@ die Console schließen und dann kann man sich unter [/admin/]() mit diesen Daten
 
 Einen User-Server anlegen. Ruby-Version: 2.5.1.
 
-_Hinweis zum User-Server_: Die User-Server auf Artfiles benutzen Phusion Passenger als App-Server. Damit das funktioniert als Verzeichnis nicht das Verzeichnis angeben in dem der Code liegt, sondern das Verzeichnis _public/_ das in innerhalb des Verzeichnisses liegt.
+_Hinweis zum User-Server_: Die User-Server auf Artfiles benutzen Phusion Passenger als App-Server. Damit das funktioniert als Verzeichnis nicht das Verzeichnis angeben in dem der Code liegt, sondern das Verzeichnis _public/_ das innerhalb des Verzeichnisses liegt.
 
 ## Update
 
