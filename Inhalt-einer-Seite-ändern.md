@@ -63,7 +63,7 @@ So sieht der relevante Teil der Tabelle aus:
 </table>
 ```
 
-Wie im Controller definiert, ist `@plants` eine Liste aller Anlagen der Genossenschaft. Durch den Ausruck `<% @plants.each do |plant| %><% end %>` iterieren wir durch die Anlagen und wiederholen den eingschlossenen Block.
+Wie im Controller definiert, ist `@plants` eine Liste aller Anlagen der Genossenschaft. Durch den Ausdruck `<% @plants.each do |plant| %><% end %>` iterieren wir durch die Anlagen und wiederholen den eingschlossenen Block.
 
 Um die Tabelle zu erweitern muss man also nur folgende Zeile hinzufügen:
 

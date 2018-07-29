@@ -10,6 +10,8 @@ git clone https://github.com/morris-frank/buergerwerke-portal.git .
 
 (Klont den gesamten Code in den aktuellen Ordner)
 
+Ganz wichtig: Es muss der Master-Key kopiert werden! (`/config/master.key`) dieser entschlüsselt die Credentials (`/config/credentials.yml.enc`). Sollte der Master Key nicht mehr vorhanden sein, müssen die credentials gelöscht und neu erstellt werden. Der Master Key ist das _wichtigste Geheimnis_ und zu schützen.
+
 ---
 
 Danach fortsetzen bei [Install](#install)
@@ -27,7 +29,7 @@ Nach einer Neuinstallation muss man von Hand einen Admin Account anlegen, da man
 Dazu eine Console öffnen:
 
 ```bash
-RAILS_ENV rails c
+rails c
 ```
 
 und dann in dieser zum Beispiel:
