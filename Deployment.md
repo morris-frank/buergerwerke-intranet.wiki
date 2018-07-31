@@ -84,7 +84,14 @@ RAILS_ENV=production rails assets:precompile
 
 ---
 
+Die Error Seiten sind Teil der Asset pipeline (`app/assets/html/*html.erb`). Beim Ausführen von `precompile` werden diese statischen Seiten auch in den Assets Ordner kompiliert. z.B. `public/assets/404.html`. Damit der Webserver die neuen Versionen auch benutzt, müssen sie noch ein Verzeichnis nach Oben kopiert werden. Momentan passiert das noch von Hand:
+
+```bash
+cp public/assets/404.html public/
+cp public/assets/422.html public/
+cp public/assets/500.html public/
+```
+
+---
+
 Im Artfiles Online Interface den User Server neustarten.
-
-
-
