@@ -83,6 +83,14 @@ rails s
 
 ---
 
+Führt Geocoding für alle BEGs aus. (Eigentlich nie notwendig, geocoding passiert beim Speichern des objekts)
+
+```bash
+rails geocode:all CLASS=Cooperative
+```
+
+---
+
 ## Zu verwendende Datenbank bestimmen
 
 In Rails gibt es ja verschiedene _Enviroments_ also Umgebungen die eigene Einstellungen (in `/config/enviroments/*rb`) und Datenbanken haben. Typischerweise sind das _development_, _production_ und _testing_. Während ich entwickle führe ich den Server immer im _development_ Modus aus, aber auf dem Webspace wird der Userserver im _production_ Modus gestartet. Man kann parallel alle Enviroments haben, also könnte ich auch auf dem Webspace eine _development_ Datenbank erstellen und einen entsprechenden Server starten.
