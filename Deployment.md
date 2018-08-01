@@ -94,4 +94,4 @@ cp public/assets/500.html public/
 
 ---
 
-Im Artfiles Online Interface den User Server neustarten.
+Im Artfiles Online Interface den User Server neustarten. Wichtig vor allem, wenn Konfigurationsdateien geändert werden.
