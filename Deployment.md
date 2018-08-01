@@ -48,6 +48,7 @@ _Hinweis zum User-Server_: Die User-Server auf Artfiles benutzen Phusion Passeng
 
 ## Update
 
+Über SSH auf den Artfiles Server wechseln und dann dort die Kommandos ausführen. 
 In das Verzeichnis wechseln in dem die App gespeichert ist. Dann:
 
 ```bash
